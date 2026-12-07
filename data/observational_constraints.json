@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "description": "Observational constraints for the Neutron Star EoS winter project (M-R plane and Lambda).",
+    "units": {
+      "mass": "M_sun",
+      "radius": "km",
+      "tidal_deformability": "dimensionless"
+    },
+    "ellipse_convention": "Axis-aligned (zero-correlation) Gaussian approximation in the (R, M) plane. 1sigma = 68% and 2sigma = 95% regions with delta_chi2 = -2 ln(1 - CL) for 2 d.o.f. Use matplotlib.patches.Ellipse(xy=(center_R_km, center_M_Msun), width=2*semi_major, height=2*semi_minor, angle=angle_deg). Real NICER posteriors are non-Gaussian and correlated; this is a teaching approximation."
+  },
+  "pulsar_mass_floor": {
+    "pulsar": "PSR J0740+6620",
+    "M_Msun": 2.08,
+    "sigma_M_Msun": 0.07,
+    "band_1sigma_Msun": [
+      2.01,
+      2.15
+    ],
+    "band_2sigma_Msun": [
+      1.94,
+      2.22
+    ],
+    "interpretation": "An EoS is ruled out if its M_max falls below the band (lower edge: 2.01 at 1sigma, 1.94 at 2sigma)."
+  },
+  "nicer": {
+    "PSR_J0030+0451": {
+      "pulsar": "PSR J0030+0451",
+      "M_Msun": 1.44,
+      "sigma_M_Msun": 0.15,
+      "R_km": 13.02,
+      "sigma_R_km": 1.15,
+      "correlation_R_M": 0.0,
+      "source_hint": "symmetrized summary of the Miller et al. (2019) posterior",
+      "ellipses": {
+        "1sigma": {
+          "confidence_level": 0.68,
+          "delta_chi2": 2.27886856637673,
+          "center_R_km": 13.02,
+          "center_M_Msun": 1.44,
+          "semi_major": 1.736031013269413,
+          "semi_minor": 0.22643882781774954,
+          "angle_deg": 0.0,
+          "half_extent_R_km": 1.736031013269413,
+          "half_extent_M_Msun": 0.22643882781774954
+        },
+        "2sigma": {
+          "confidence_level": 0.95,
+          "delta_chi2": 5.99146454710798,
+          "center_R_km": 13.02,
+          "center_M_Msun": 1.44,
+          "semi_major": 2.814908855282938,
+          "semi_minor": 0.3671620246021224,
+          "angle_deg": 0.0,
+          "half_extent_R_km": 2.814908855282938,
+          "half_extent_M_Msun": 0.3671620246021224
+        }
+      }
+    },
+    "PSR_J0740+6620": {
+      "pulsar": "PSR J0740+6620",
+      "M_Msun": 2.08,
+      "sigma_M_Msun": 0.07,
+      "R_km": 12.39,
+      "sigma_R_km": 1.1,
+      "correlation_R_M": 0.0,
+      "source_hint": "symmetrized summary of the Riley et al. (2021) posterior",
+      "ellipses": {
+        "1sigma": {
+          "confidence_level": 0.68,
+          "delta_chi2": 2.27886856637673,
+          "center_R_km": 12.39,
+          "center_M_Msun": 2.08,
+          "semi_major": 1.66055140399683,
+          "semi_minor": 0.10567145298161647,
+          "angle_deg": 0.0,
+          "half_extent_R_km": 1.66055140399683,
+          "half_extent_M_Msun": 0.10567145298161647
+        },
+        "2sigma": {
+          "confidence_level": 0.95,
+          "delta_chi2": 5.99146454710798,
+          "center_R_km": 12.39,
+          "center_M_Msun": 2.08,
+          "semi_major": 2.692521513748898,
+          "semi_minor": 0.17134227814765715,
+          "angle_deg": 0.0,
+          "half_extent_R_km": 2.692521513748898,
+          "half_extent_M_Msun": 0.17134227814765715
+        }
+      }
+    }
+  },
+  "gw170817": {
+    "radius_1p4": {
+      "R_km": 11.9,
+      "half_width_km": 1.4,
+      "band_km": [
+        10.5,
+        13.3
+      ],
+      "note": "Published as a 90% credible interval (LIGO/Virgo 2018); draw as a band, not a Gaussian 1sigma."
+    },
+    "tidal_deformability": {
+      "Lambda_1p4_upper": 580,
+      "confidence_level": 0.9,
+      "interpretation": "An EoS is disfavoured if Lambda(1.4 M_sun) > 580."
+    }
+  }
+}

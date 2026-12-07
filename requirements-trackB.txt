@@ -1,0 +1,8 @@
+# Level 3 Track B additional dependencies.
+# On Linux/Windows CPU-only laptops, install CPU PyTorch FIRST to avoid CUDA wheels:
+#   pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+# (On macOS or Google Colab, run: pip install torch==2.10.0)
+# Then install this file:
+#   pip install -r requirements-trackB.txt
+emcee==3.1.6
+corner==2.3.0
